@@ -21,7 +21,10 @@ const SideBar = ({ collapsed, toggled, handleToggleSidebar }) => {
         backgroundColor="#2c3e50"
       >
         <Menu>
-          <MenuItem icon={<DiReact size="2em" color="#00bfff" />}>
+          <MenuItem
+            icon={<DiReact size="2em" color="#00bfff" />}
+            component={<Link to="/" />}
+          >
             Hỏi Dân IT
           </MenuItem>
         </Menu>
