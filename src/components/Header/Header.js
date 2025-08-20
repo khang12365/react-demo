@@ -27,12 +27,6 @@ const Header = () => {
           <Nav>
             <button className="btn-login">Log in</button>
             <button className="btn-signup">Sign up</button>
-            {/* <NavDropdown title="Settings" id="basic-nav-dropdown">
-              <NavDropdown.Item>Log In</NavDropdown.Item>
-              <NavDropdown.Item>Log Out</NavDropdown.Item>
-              <NavDropdown.Divider />
-              <NavDropdown.Item>Profile</NavDropdown.Item>
-            </NavDropdown> */}
           </Nav>
         </Navbar.Collapse>
       </Container>
